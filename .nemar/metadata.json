@@ -1,0 +1,65 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Antonio Maria Chiarelli": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.25866682",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.jbo.30.s2.s23912",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000988",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000988",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "19.47 MB (23 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset collected with a diffuse optical tomography system designed to scan patients with acute traumatic brain injury in the intensive care unit. The recordings come from a prospective study on healthy volunteers that evaluated the feasibility of the system. The data are formatted according to BIDS.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "traumatic brain injury"
+    },
+    {
+      "term": "intensive care unit"
+    },
+    {
+      "term": "healthy volunteers"
+    }
+  ],
+  "source_hash": "b6df0092b0170f56e0d9d316edc30646e1e62de6ec4472a4b9dde5e741a0f577"
+}
