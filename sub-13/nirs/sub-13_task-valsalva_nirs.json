@@ -1,0 +1,10 @@
+{
+  "TaskName": "valsalva",
+  "SamplingFrequency": 2.0,
+  "NIRSChannelCount": 240,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 50.5,
+  "RecordingType": "continuous",
+  "TaskDescription": "Valsalva maneuver (10 s breath-hold at t=20..30 s within 50 s trial-averaged window; OD at 690/830 nm)."
+}

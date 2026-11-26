@@ -1,0 +1,24 @@
+{
+  "Name": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Antonio Maria Chiarelli"
+  ],
+  "EthicsApprovals": [
+    "The study was conformed to the Declaration of Helsinki and was approved by the East of England-Essex Research Ethics Committee on September 22, 2017. (europepmc:PMC12443069 (doi:10.1117/1.jbo.30.s2.s23912))"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/A_diffuse_optical_tomography_system_to_scan_acute_traumatic_brain_injury_patients_in_the_intensive_care_unit_a_prospective_study_on_healthy_volunteers/25866682/1",
+    "https://doi.org/10.1117/1.jbo.30.s2.s23912"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/A_diffuse_optical_tomography_system_to_scan_acute_traumatic_brain_injury_patients_in_the_intensive_care_unit_a_prospective_study_on_healthy_volunteers/25866682/1",
+      "DOI": "doi:10.6084/m9.figshare.25866682"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

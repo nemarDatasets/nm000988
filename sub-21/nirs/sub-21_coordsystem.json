@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "3-D optode coordinates in template MRI voxel/head space (mm) from JAC830.jac coarse_mesh."
+}
