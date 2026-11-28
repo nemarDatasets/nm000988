@@ -1,9 +1,9 @@
 {
   "Name": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Antonio Maria Chiarelli"
   ],
@@ -20,5 +20,15 @@
       "DOI": "doi:10.6084/m9.figshare.25866682"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "Per-volunteer averaged optical-density time courses in channel space provided by the original authors (`dataChannelSpace.mat`, figshare 25866682)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
+    }
+  ]
 }
