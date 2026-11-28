@@ -1,3 +1,6 @@
+1.1.1 2026-11-28
+  - SNIRF files: data type label OD renamed to dOD (SNIRF specification name).
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.1.0 2026-11-28
   - Relabelled as a derivative dataset (DatasetType: derivative, GeneratedBy added): the files are averaged responses computed by the original authors, not raw continuous recordings. Sidecars changed from RecordingType continuous to epoched; README rewritten to describe the processing in the source's words. No data file was changed.
   - Removed sub-15 (identical to sub-14 in the source .mat itself) and sub-03 (50.4% of channels NaN in the source).

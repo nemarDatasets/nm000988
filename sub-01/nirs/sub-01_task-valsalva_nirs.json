@@ -7,5 +7,6 @@
   "RecordingDuration": 50.5,
   "RecordingType": "epoched",
   "TaskDescription": "Valsalva maneuver (10 s breath-hold at t=20..30 s within 50 s trial-averaged window; OD at 690/830 nm).",
-  "EpochLength": 50.5
+  "EpochLength": 50.5,
+  "SNIRFContainerNotes": "The data type label is dOD, the SNIRF name for change in optical density (it was written as OD before)."
 }

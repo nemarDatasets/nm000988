@@ -25,3 +25,6 @@ Format conversion only: the authors' processed export was written to SNIRF (proc
 
 ## Ethics
 The study was conformed to the Declaration of Helsinki and was approved by the East of England-Essex Research Ethics Committee on September 22, 2017. (europepmc:PMC12443069 (doi:10.1117/1.jbo.30.s2.s23912))
+## SNIRF container notes
+- The data type label is `dOD`, the SNIRF name for change in optical density (it was written as `OD` before).
+- All 20 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
