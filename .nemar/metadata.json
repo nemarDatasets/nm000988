@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
-  "description": "A derivative fNIRS dataset of trial-averaged optical-density changes at 690 and 830 nm, recorded with a frequency-domain diffuse optical tomography system in healthy volunteers performing the Valsalva manoeuvre in a simulated intensive care unit environment. The study prospectively tests a system intended for scanning acute traumatic brain injury patients. Data are provided per volunteer in channel space and converted to SNIRF with BIDS sidecars.",
+  "description": "This derivative dataset provides trial-averaged optical-density changes recorded with a frequency-domain diffuse optical tomography/near-infrared spectroscopy system in healthy volunteers during Valsalva manoeuvres in a simulated intensive care unit environment. The data are stored in SNIRF format for 20 participants at 690 and 830 nm, and the work supports development of optical neuroimaging for acute traumatic brain injury patients.",
+  "methods_description": "Participants were scanned with a frequency-domain near-infrared spectroscopy device during 5 Valsalva manoeuvres in a simulated ICU environment. Averaged responses cover about 50 s (20 s before, 10 s manoeuvre, 20 s after) at 2 Hz, expressed as optical-density change per source-detector pair at 690 and 830 nm.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -10,10 +11,13 @@
   },
   "keywords": [
     {
+      "term": "diffuse optical tomography"
+    },
+    {
       "term": "fNIRS"
     },
     {
-      "term": "diffuse optical tomography"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "traumatic brain injury"
@@ -25,9 +29,6 @@
     },
     {
       "term": "intensive care unit"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -66,6 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Participants were scanned with a frequency-domain near-infrared spectroscopy device during 5 Valsalva manoeuvres in a simulated ICU environment. Each file holds one volunteer's averaged response over a 50 s window (20 s before, 10 s manoeuvre, 20 s after), sampled at 2 Hz, at 690 and 830 nm.",
-  "source_hash": "f705805f4b12202a83e925f36ab32a87bcf8e58132e13d4ebdbcb1058f3087b6"
+  "source_hash": "6a8a4f199f1dae44297a3af8c6168600dd6495dad28c2e233dedb641d8ba01df"
 }
