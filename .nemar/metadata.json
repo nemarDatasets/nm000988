@@ -1,9 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
+  "description": "A derivative fNIRS dataset of trial-averaged optical-density changes at 690 and 830 nm, recorded with a frequency-domain diffuse optical tomography system in healthy volunteers performing the Valsalva manoeuvre in a simulated intensive care unit environment. The study prospectively tests a system intended for scanning acute traumatic brain injury patients. Data are provided per volunteer in channel space and converted to SNIRF with BIDS sidecars.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Antonio Maria Chiarelli": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "traumatic brain injury"
+    },
+    {
+      "term": "Valsalva Maneuver",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014636"
+    },
+    {
+      "term": "intensive care unit"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.25866682",
@@ -26,14 +52,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "19.47 MB (23 files)"
   ],
@@ -43,23 +66,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset collected with a diffuse optical tomography system designed to scan patients with acute traumatic brain injury in the intensive care unit. The recordings come from a prospective study on healthy volunteers that evaluated the feasibility of the system. The data are formatted according to BIDS.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "diffuse optical tomography"
-    },
-    {
-      "term": "traumatic brain injury"
-    },
-    {
-      "term": "intensive care unit"
-    },
-    {
-      "term": "healthy volunteers"
-    }
-  ],
-  "source_hash": "b6df0092b0170f56e0d9d316edc30646e1e62de6ec4472a4b9dde5e741a0f577"
+  "methods_description": "Participants were scanned with a frequency-domain near-infrared spectroscopy device during 5 Valsalva manoeuvres in a simulated ICU environment. Each file holds one volunteer's averaged response over a 50 s window (20 s before, 10 s manoeuvre, 20 s after), sampled at 2 Hz, at 690 and 830 nm.",
+  "source_hash": "f705805f4b12202a83e925f36ab32a87bcf8e58132e13d4ebdbcb1058f3087b6"
 }
