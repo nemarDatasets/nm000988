@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A diffuse optical tomography system to scan acute traumatic brain injury patients in the intensive care unit: a prospective study on healthy volunteers",
-  "description": "This derivative dataset provides trial-averaged optical-density changes recorded with a frequency-domain diffuse optical tomography/near-infrared spectroscopy system in healthy volunteers during Valsalva manoeuvres in a simulated intensive care unit environment. The data are stored in SNIRF format for 20 participants at 690 and 830 nm, and the work supports development of optical neuroimaging for acute traumatic brain injury patients.",
-  "methods_description": "Participants were scanned with a frequency-domain near-infrared spectroscopy device during 5 Valsalva manoeuvres in a simulated ICU environment. Averaged responses cover about 50 s (20 s before, 10 s manoeuvre, 20 s after) at 2 Hz, expressed as optical-density change per source-detector pair at 690 and 830 nm.",
+  "description": "A derivative fNIRS/diffuse optical tomography dataset containing trial-averaged optical-density changes at 690 and 830 nm from healthy volunteers performing Valsalva manoeuvres in a simulated intensive care unit environment. Data were acquired with a frequency-domain near-infrared spectroscopy system developed for scanning acute traumatic brain injury patients, and are provided in channel space as SNIRF files with BIDS sidecars. The dataset includes 20 participants, each with one averaged response of about 50 s.",
+  "methods_description": "Participants were scanned with a frequency-domain near-infrared spectroscopy device during 5 Valsalva manoeuvres in a simulated ICU environment. Averaged optical-density responses (20 s baseline, 10 s manoeuvre, 20 s recovery) at 690 and 830 nm were converted to SNIRF without further filtering, averaging, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -11,13 +11,10 @@
   },
   "keywords": [
     {
-      "term": "diffuse optical tomography"
-    },
-    {
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "diffuse optical tomography"
     },
     {
       "term": "traumatic brain injury"
@@ -29,6 +26,9 @@
     },
     {
       "term": "intensive care unit"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -59,13 +59,14 @@
     "nirs"
   ],
   "sizes": [
-    "19.47 MB (23 files)"
+    "37.36 MB (43 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6a8a4f199f1dae44297a3af8c6168600dd6495dad28c2e233dedb641d8ba01df"
+  "source_hash": "7db20828e9cd1c3d850e871bd1846b7d80b77c87e06469fd46b96798914cac65"
 }
